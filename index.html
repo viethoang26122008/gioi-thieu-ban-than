@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giới thiệu bản thân - Nguyễn Cao Việt Hoàng</title>
+  <style>
+    * { box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { margin: 0; background: #f4f6f9; color: #222; line-height: 1.6; }
+    header { background: #004080; color: #fff; text-align: center; padding: 24px 16px; }
+    .container { max-width: 850px; margin: 20px auto; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .profile { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+    .profile img { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 3px solid #004080; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    th { background: #e9eef5; }
+    input, textarea, button { width: 100%; padding: 8px; margin-top: 6px; margin-bottom: 12px; border: 1px solid #ccc; border-radius: 4px; }
+    button { background: #004080; color: #fff; border: none; cursor: pointer; font-weight: bold; }
+    @media (max-width: 600px) { .profile { flex-direction: column; text-align: center; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Nguyễn Cao Việt Hoàng</h1>
+    <p>Sinh viên Lớp Công nghệ thông tin 2 - MSSV: 261231559</p>
+  </header>
+  <main class="container">
+    <section class="profile">
+      <img src="https://flaticon.com" alt="Ảnh đại diện sinh viên Nguyễn Cao Việt Hoàng">
+      <div>
+        <h2>Giới thiệu chung</h2>
+        <p>Xin chào! Mình là sinh viên ngành Công nghệ thông tin, yêu thích lập trình Web, mạng máy tính và phát triển phần mềm.</p>
+        <p>Kết nối qua <a href="https://github.com" target="_blank">GitHub cá nhân</a>.</p>
+      </div>
+    </section>
+    <section>
+      <h2>Kỹ năng &amp; Sở thích</h2>
+      <ul>
+        <li>Lập trình cơ bản: C/C++, Python, HTML5, CSS3</li>
+        <li>Quản trị mạng máy tính cơ bản và sử dụng công cụ Git/GitHub</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Thông tin học tập</h2>
+      <table>
+        <tr><th>Mốc thời gian</th><th>Nội dung</th><th>Đơn vị</th></tr>
+        <tr><td>2026 - Nay</td><td>Sinh viên ngành Công nghệ thông tin</td><td>Lớp CNTT 2</td></tr>
+        <tr><td>Học kỳ I</td><td>Học phần Nhập môn ngành CNTT</td><td>Hoàn thành BTH 1–4</td></tr>
+      </table>
+    </section>
+    <section>
+      <h2>Biểu mẫu liên hệ</h2>
+      <form>
+        <label>Họ và tên:</label><input type="text" placeholder="Nhập họ tên của bạn" required>
+        <label>Email:</label><input type="email" placeholder="Nhập địa chỉ email" required>
+        <label>Lời nhắn:</label><textarea rows="3" placeholder="Nội dung liên hệ..."></textarea>
+        <button type="submit">Gửi liên hệ</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
